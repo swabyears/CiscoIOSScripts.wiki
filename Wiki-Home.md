@@ -1,4 +1,4 @@
-# Welcome to the CiscoIOSScripts wiki!
+# CiscoIOSScripts wiki
 
 This wiki holds the docs for the Cisco IOS scripts that are in this repo.
 
